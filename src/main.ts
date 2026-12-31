@@ -70,7 +70,7 @@ logAvailable("Available books (book 1 must be absent)");
 // 5) Повторна позика тієї ж книги — очікуємо 'Already borrowed by <name>'
 try {
   console.log(
-    "\n→ Borrow book id=1 again by 'Bob': expect 'Already borrowed by Alice'"
+    "\n→ Borrow book id=1 again by 'Bob': expect 'Already borrowed by Alice'",
   );
   library.borrow("1", "Bob");
 } catch (e) {
@@ -110,7 +110,7 @@ library.borrow("3", "Charlie");
 
 try {
   console.log(
-    "\n→ Remove borrowed book id=3: expect 'Cannot remove borrowed item'"
+    "\n→ Remove borrowed book id=3: expect 'Cannot remove borrowed item'",
   );
   library.remove("3");
 } catch (e) {
